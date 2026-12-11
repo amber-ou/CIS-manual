@@ -1,0 +1,13 @@
+<!-- 測試用 SVG（TEST ONLY）：非任何真實品牌。直式組合。 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" width="360" height="300">
+  <circle cx="160" cy="80" r="60" fill="#0F766E"/>
+  <rect x="150" y="40" width="70" height="70" rx="8" fill="#F59E0B"/>
+  <g fill="#0F766E">
+    <path d="M0 200h70v16H43v64H27v-64H0z"/>
+    <path d="M82 200h56v16H98v16h34v16H98v16h40v16H82z"/>
+    <path d="M150 200h56v16h-40v16h40v48h-56v-16h40v-16h-40z"/>
+    <path d="M218 200h70v16h-27v64h-16v-64h-27z"/>
+    <path d="M300 200h16v80h-16z"/>
+    <path d="M328 262h16v18h-16z"/>
+  </g>
+</svg>

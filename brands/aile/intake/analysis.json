@@ -1,0 +1,1660 @@
+{
+  "logos": [
+    {
+      "file": "/home/user/CIS-manual/brands/aile/input/Aile_logo_icon.svg",
+      "fileName": "Aile_logo_icon.svg",
+      "viewBox": {
+        "x": 0,
+        "y": 0,
+        "width": 927,
+        "height": 300
+      },
+      "widthAttr": "927",
+      "heightAttr": "300",
+      "visibleBounds": {
+        "x": 0,
+        "y": 0,
+        "x1": 926.538,
+        "y1": 300,
+        "width": 926.538,
+        "height": 300
+      },
+      "aspectRatio": 3.0885,
+      "aspectLabel": "3.09 : 1",
+      "orientation": "horizontal",
+      "layout": "horizontal-lockup",
+      "filePadding": {
+        "left": 0,
+        "top": 0,
+        "right": 0.462,
+        "bottom": 0
+      },
+      "hasFilePadding": false,
+      "geometryOverflow": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "colours": [
+        {
+          "hex": "#3F8EFC",
+          "alpha": 1,
+          "kinds": [
+            "fill"
+          ],
+          "count": 5
+        }
+      ],
+      "isSingleColour": true,
+      "elements": [
+        {
+          "index": 0,
+          "tag": "path",
+          "id": null,
+          "fill": "#3F8EFC",
+          "stroke": null
+        },
+        {
+          "index": 1,
+          "tag": "path",
+          "id": null,
+          "fill": "#3F8EFC",
+          "stroke": null
+        },
+        {
+          "index": 2,
+          "tag": "path",
+          "id": null,
+          "fill": "#3F8EFC",
+          "stroke": null
+        },
+        {
+          "index": 3,
+          "tag": "path",
+          "id": null,
+          "fill": "#3F8EFC",
+          "stroke": null
+        },
+        {
+          "index": 4,
+          "tag": "path",
+          "id": null,
+          "fill": "#3F8EFC",
+          "stroke": null
+        }
+      ],
+      "clusters": [
+        {
+          "id": "cluster-0",
+          "elementCount": 1,
+          "members": [
+            4
+          ],
+          "bbox": {
+            "x": 0,
+            "y": 0,
+            "x1": 360.942,
+            "y1": 300,
+            "width": 360.942,
+            "height": 300
+          }
+        },
+        {
+          "id": "cluster-1",
+          "elementCount": 4,
+          "members": [
+            3,
+            0,
+            1,
+            2
+          ],
+          "bbox": {
+            "x": 396.806,
+            "y": 37.01,
+            "x1": 926.538,
+            "y1": 263,
+            "width": 529.732,
+            "height": 225.99
+          }
+        }
+      ],
+      "clusterAxis": "x",
+      "clusterGaps": [
+        35.864
+      ],
+      "rasterCheck": {
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "x1": 926.61,
+          "y1": 300.12
+        },
+        "toleranceUnits": 0.579,
+        "maxDeviation": 0.116,
+        "agrees": true
+      }
+    }
+  ],
+  "designSystem": {
+    "source": {
+      "file": "/home/user/CIS-manual/brands/aile/input/AilePro Library(1).md",
+      "format": "markdown",
+      "title": "AilePro Library"
+    },
+    "counts": {
+      "tokens": 122,
+      "colors": 39,
+      "aliases": 26,
+      "typeStyles": 9
+    },
+    "colors": [
+      {
+        "path": "Color/Other Color/Black",
+        "collection": "Component Tokens",
+        "group": "Color/Other Color",
+        "name": "Black",
+        "hex": "#000000",
+        "alpha": 1,
+        "raw": "#000000",
+        "scopes": [
+          "TEXT_FILL",
+          "STROKE_COLOR"
+        ]
+      },
+      {
+        "path": "Color/Other Color/Cyan-500",
+        "collection": "Component Tokens",
+        "group": "Color/Other Color",
+        "name": "Cyan-500",
+        "hex": "#31C0FF",
+        "alpha": 1,
+        "raw": "#31C0FF",
+        "scopes": [
+          "FRAME_FILL"
+        ]
+      },
+      {
+        "path": "Color/Other Color/Blue Gray-30%",
+        "collection": "Component Tokens",
+        "group": "Color/Other Color",
+        "name": "Blue Gray-30%",
+        "hex": "#68809D",
+        "alpha": 0.3,
+        "raw": "#68809D（30% 不透明度）",
+        "scopes": [
+          "FRAME_FILL"
+        ]
+      },
+      {
+        "path": "Color/Other Color/Red-400",
+        "collection": "Component Tokens",
+        "group": "Color/Other Color",
+        "name": "Red-400",
+        "hex": "#BB7979",
+        "alpha": 1,
+        "raw": "#BB7979",
+        "scopes": [
+          "TEXT_FILL"
+        ]
+      },
+      {
+        "path": "Color/Other Color/Red-600",
+        "collection": "Component Tokens",
+        "group": "Color/Other Color",
+        "name": "Red-600",
+        "hex": "#C43542",
+        "alpha": 1,
+        "raw": "#C43542",
+        "scopes": [
+          "FRAME_FILL"
+        ]
+      },
+      {
+        "path": "Color/Other Color/Red-500",
+        "collection": "Component Tokens",
+        "group": "Color/Other Color",
+        "name": "Red-500",
+        "hex": "#D73A49",
+        "alpha": 1,
+        "raw": "#D73A49",
+        "scopes": [
+          "FRAME_FILL",
+          "TEXT_FILL",
+          "STROKE_COLOR"
+        ]
+      },
+      {
+        "path": "Color/Other Color/Red-50",
+        "collection": "Component Tokens",
+        "group": "Color/Other Color",
+        "name": "Red-50",
+        "hex": "#FBEBED",
+        "alpha": 1,
+        "raw": "#FBEBED",
+        "scopes": [
+          "FRAME_FILL"
+        ]
+      },
+      {
+        "path": "Color/Other Color/Green-50",
+        "collection": "Component Tokens",
+        "group": "Color/Other Color",
+        "name": "Green-50",
+        "hex": "#E6FFED",
+        "alpha": 1,
+        "raw": "#E6FFED",
+        "scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL",
+          "TEXT_FILL",
+          "STROKE_COLOR"
+        ]
+      },
+      {
+        "path": "Color/Other Color/Green-500",
+        "collection": "Component Tokens",
+        "group": "Color/Other Color",
+        "name": "Green-500",
+        "hex": "#22C55E",
+        "alpha": 1,
+        "raw": "#22C55E",
+        "scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL",
+          "TEXT_FILL",
+          "STROKE_COLOR"
+        ]
+      },
+      {
+        "path": "Color/Other Color/Amber-50",
+        "collection": "Component Tokens",
+        "group": "Color/Other Color",
+        "name": "Amber-50",
+        "hex": "#FFFBEB",
+        "alpha": 1,
+        "raw": "#FFFBEB",
+        "scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL",
+          "TEXT_FILL",
+          "STROKE_COLOR"
+        ]
+      },
+      {
+        "path": "Color/Other Color/Amber-500",
+        "collection": "Component Tokens",
+        "group": "Color/Other Color",
+        "name": "Amber-500",
+        "hex": "#F59E0B",
+        "alpha": 1,
+        "raw": "#F59E0B",
+        "scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL",
+          "TEXT_FILL",
+          "STROKE_COLOR"
+        ]
+      },
+      {
+        "path": "Color/Other Color/Green-600",
+        "collection": "Component Tokens",
+        "group": "Color/Other Color",
+        "name": "Green-600",
+        "hex": "#15803D",
+        "alpha": 1,
+        "raw": "#15803D",
+        "scopes": [
+          "TEXT_FILL"
+        ]
+      },
+      {
+        "path": "Color/Other Color/Amber-600",
+        "collection": "Component Tokens",
+        "group": "Color/Other Color",
+        "name": "Amber-600",
+        "hex": "#B45309",
+        "alpha": 1,
+        "raw": "#B45309",
+        "scopes": [
+          "TEXT_FILL"
+        ]
+      },
+      {
+        "path": "Color/Secondary/Secondary-900",
+        "collection": "Component Tokens",
+        "group": "Color/Secondary",
+        "name": "Secondary-900",
+        "hex": "#1B3C69",
+        "alpha": 1,
+        "raw": "#1B3C69",
+        "scopes": [
+          "SHAPE_FILL",
+          "TEXT_FILL",
+          "STROKE_COLOR"
+        ]
+      },
+      {
+        "path": "Color/Secondary/Secondary-850",
+        "collection": "Component Tokens",
+        "group": "Color/Secondary",
+        "name": "Secondary-850",
+        "hex": "#213F66",
+        "alpha": 1,
+        "raw": "#213F66",
+        "scopes": [
+          "FRAME_FILL"
+        ]
+      },
+      {
+        "path": "Color/Secondary/Secondary-600",
+        "collection": "Component Tokens",
+        "group": "Color/Secondary",
+        "name": "Secondary-600",
+        "hex": "#3A81E4",
+        "alpha": 1,
+        "raw": "#3A81E4",
+        "scopes": [
+          "FRAME_FILL"
+        ]
+      },
+      {
+        "path": "Color/Secondary/Secondary-500",
+        "collection": "Component Tokens",
+        "group": "Color/Secondary",
+        "name": "Secondary-500",
+        "hex": "#408EFB",
+        "alpha": 1,
+        "raw": "#408EFB",
+        "scopes": [
+          "FRAME_FILL"
+        ]
+      },
+      {
+        "path": "Color/Secondary/Secondary-150",
+        "collection": "Component Tokens",
+        "group": "Color/Secondary",
+        "name": "Secondary-150",
+        "hex": "#B7D8FF",
+        "alpha": 1,
+        "raw": "#B7D8FF",
+        "scopes": [
+          "STROKE_COLOR"
+        ]
+      },
+      {
+        "path": "Color/Secondary/Secondary-100",
+        "collection": "Component Tokens",
+        "group": "Color/Secondary",
+        "name": "Secondary-100",
+        "hex": "#C4DCFE",
+        "alpha": 1,
+        "raw": "#C4DCFE",
+        "scopes": [
+          "FRAME_FILL",
+          "STROKE_COLOR"
+        ]
+      },
+      {
+        "path": "Color/Secondary/Secondary-75",
+        "collection": "Component Tokens",
+        "group": "Color/Secondary",
+        "name": "Secondary-75",
+        "hex": "#DAEBFF",
+        "alpha": 1,
+        "raw": "#DAEBFF",
+        "scopes": [
+          "FRAME_FILL"
+        ]
+      },
+      {
+        "path": "Color/Secondary/Secondary-50",
+        "collection": "Component Tokens",
+        "group": "Color/Secondary",
+        "name": "Secondary-50",
+        "hex": "#ECF4FF",
+        "alpha": 1,
+        "raw": "#ECF4FF",
+        "scopes": [
+          "FRAME_FILL"
+        ]
+      },
+      {
+        "path": "Color/Neutral/Neutral-950",
+        "collection": "Component Tokens",
+        "group": "Color/Neutral",
+        "name": "Neutral-950",
+        "hex": "#1F2937",
+        "alpha": 1,
+        "raw": "#1F2937",
+        "scopes": [
+          "FRAME_FILL",
+          "TEXT_FILL",
+          "STROKE_COLOR"
+        ]
+      },
+      {
+        "path": "Color/Neutral/Neutral-900",
+        "collection": "Component Tokens",
+        "group": "Color/Neutral",
+        "name": "Neutral-900",
+        "hex": "#363A3E",
+        "alpha": 1,
+        "raw": "#363A3E",
+        "scopes": [
+          "TEXT_FILL"
+        ]
+      },
+      {
+        "path": "Color/Neutral/Neutral-700",
+        "collection": "Component Tokens",
+        "group": "Color/Neutral",
+        "name": "Neutral-700",
+        "hex": "#5B6368",
+        "alpha": 1,
+        "raw": "#5B6368",
+        "scopes": [
+          "SHAPE_FILL",
+          "TEXT_FILL",
+          "STROKE_COLOR"
+        ]
+      },
+      {
+        "path": "Color/Neutral/Neutral-650",
+        "collection": "Component Tokens",
+        "group": "Color/Neutral",
+        "name": "Neutral-650",
+        "hex": "#6E6E6E",
+        "alpha": 1,
+        "raw": "#6E6E6E",
+        "scopes": [
+          "TEXT_FILL"
+        ]
+      },
+      {
+        "path": "Color/Neutral/Neutral-600",
+        "collection": "Component Tokens",
+        "group": "Color/Neutral",
+        "name": "Neutral-600",
+        "hex": "#747E86",
+        "alpha": 1,
+        "raw": "#747E86",
+        "scopes": [
+          "TEXT_FILL"
+        ]
+      },
+      {
+        "path": "Color/Neutral/Neutral-500",
+        "collection": "Component Tokens",
+        "group": "Color/Neutral",
+        "name": "Neutral-500",
+        "hex": "#808B93",
+        "alpha": 1,
+        "raw": "#808B93",
+        "scopes": [
+          "TEXT_FILL",
+          "STROKE_COLOR"
+        ]
+      },
+      {
+        "path": "Color/Neutral/Neutral-300",
+        "collection": "Component Tokens",
+        "group": "Color/Neutral",
+        "name": "Neutral-300",
+        "hex": "#AAB1B7",
+        "alpha": 1,
+        "raw": "#AAB1B7",
+        "scopes": [
+          "TEXT_FILL"
+        ]
+      },
+      {
+        "path": "Color/Neutral/Neutral-200",
+        "collection": "Component Tokens",
+        "group": "Color/Neutral",
+        "name": "Neutral-200",
+        "hex": "#C5CACD",
+        "alpha": 1,
+        "raw": "#C5CACD",
+        "scopes": [
+          "FRAME_FILL",
+          "STROKE_COLOR"
+        ]
+      },
+      {
+        "path": "Color/Neutral/Neutral-100",
+        "collection": "Component Tokens",
+        "group": "Color/Neutral",
+        "name": "Neutral-100",
+        "hex": "#D8DBDE",
+        "alpha": 1,
+        "raw": "#D8DBDE",
+        "scopes": [
+          "FRAME_FILL",
+          "STROKE_COLOR"
+        ]
+      },
+      {
+        "path": "Color/Neutral/Neutral-50",
+        "collection": "Component Tokens",
+        "group": "Color/Neutral",
+        "name": "Neutral-50",
+        "hex": "#F2F3F4",
+        "alpha": 1,
+        "raw": "#F2F3F4",
+        "scopes": [
+          "FRAME_FILL"
+        ]
+      },
+      {
+        "path": "Color/Neutral/Neutral-0",
+        "collection": "Component Tokens",
+        "group": "Color/Neutral",
+        "name": "Neutral-0",
+        "hex": "#FFFFFF",
+        "alpha": 1,
+        "raw": "#FFFFFF",
+        "scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL",
+          "TEXT_FILL",
+          "STROKE_COLOR"
+        ]
+      },
+      {
+        "path": "Color/Primary/Primary-900",
+        "collection": "Component Tokens",
+        "group": "Color/Primary",
+        "name": "Primary-900",
+        "hex": "#29394C",
+        "alpha": 1,
+        "raw": "#29394C",
+        "scopes": [
+          "STROKE_COLOR"
+        ]
+      },
+      {
+        "path": "Color/Primary/Primary-700",
+        "collection": "Component Tokens",
+        "group": "Color/Primary",
+        "name": "Primary-700",
+        "hex": "#456181",
+        "alpha": 1,
+        "raw": "#456181",
+        "scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL",
+          "TEXT_FILL",
+          "STROKE_COLOR"
+        ]
+      },
+      {
+        "path": "Color/Primary/Primary-800",
+        "collection": "Component Tokens",
+        "group": "Color/Primary",
+        "name": "Primary-800",
+        "hex": "#4B698C",
+        "alpha": 1,
+        "raw": "#4B698C",
+        "scopes": [
+          "FRAME_FILL"
+        ]
+      },
+      {
+        "path": "Color/Primary/Primary-600",
+        "collection": "Component Tokens",
+        "group": "Color/Primary",
+        "name": "Primary-600",
+        "hex": "#587CA5",
+        "alpha": 1,
+        "raw": "#587CA5",
+        "scopes": [
+          "FRAME_FILL"
+        ]
+      },
+      {
+        "path": "Color/Primary/Primary-500",
+        "collection": "Component Tokens",
+        "group": "Color/Primary",
+        "name": "Primary-500",
+        "hex": "#6188B5",
+        "alpha": 1,
+        "raw": "#6188B5",
+        "scopes": [
+          "SHAPE_FILL",
+          "TEXT_FILL",
+          "STROKE_COLOR"
+        ]
+      },
+      {
+        "path": "Color/Primary/Primary-400",
+        "collection": "Component Tokens",
+        "group": "Color/Primary",
+        "name": "Primary-400",
+        "hex": "#81A0C4",
+        "alpha": 1,
+        "raw": "#81A0C4",
+        "scopes": [
+          "TEXT_FILL",
+          "STROKE_COLOR"
+        ]
+      },
+      {
+        "path": "Color/Primary/Primary-200",
+        "collection": "Component Tokens",
+        "group": "Color/Primary",
+        "name": "Primary-200",
+        "hex": "#B1C1D7",
+        "alpha": 1,
+        "raw": "#B1C1D7",
+        "scopes": [
+          "STROKE_COLOR"
+        ]
+      }
+    ],
+    "colorGroups": {
+      "Color/Other Color": [
+        "Color/Other Color/Black",
+        "Color/Other Color/Cyan-500",
+        "Color/Other Color/Blue Gray-30%",
+        "Color/Other Color/Red-400",
+        "Color/Other Color/Red-600",
+        "Color/Other Color/Red-500",
+        "Color/Other Color/Red-50",
+        "Color/Other Color/Green-50",
+        "Color/Other Color/Green-500",
+        "Color/Other Color/Amber-50",
+        "Color/Other Color/Amber-500",
+        "Color/Other Color/Green-600",
+        "Color/Other Color/Amber-600"
+      ],
+      "Color/Secondary": [
+        "Color/Secondary/Secondary-900",
+        "Color/Secondary/Secondary-850",
+        "Color/Secondary/Secondary-600",
+        "Color/Secondary/Secondary-500",
+        "Color/Secondary/Secondary-150",
+        "Color/Secondary/Secondary-100",
+        "Color/Secondary/Secondary-75",
+        "Color/Secondary/Secondary-50"
+      ],
+      "Color/Neutral": [
+        "Color/Neutral/Neutral-950",
+        "Color/Neutral/Neutral-900",
+        "Color/Neutral/Neutral-700",
+        "Color/Neutral/Neutral-650",
+        "Color/Neutral/Neutral-600",
+        "Color/Neutral/Neutral-500",
+        "Color/Neutral/Neutral-300",
+        "Color/Neutral/Neutral-200",
+        "Color/Neutral/Neutral-100",
+        "Color/Neutral/Neutral-50",
+        "Color/Neutral/Neutral-0"
+      ],
+      "Color/Primary": [
+        "Color/Primary/Primary-900",
+        "Color/Primary/Primary-700",
+        "Color/Primary/Primary-800",
+        "Color/Primary/Primary-600",
+        "Color/Primary/Primary-500",
+        "Color/Primary/Primary-400",
+        "Color/Primary/Primary-200"
+      ]
+    },
+    "aliases": [
+      {
+        "path": "Color/bg/canvas",
+        "collection": "Component Tokens",
+        "scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL"
+        ],
+        "target": "Component Tokens / Color/Neutral/Neutral-50",
+        "chain": [
+          "Component Tokens / Color/Neutral/Neutral-50"
+        ],
+        "resolved": {
+          "hex": "#F2F3F4",
+          "alpha": 1
+        }
+      },
+      {
+        "path": "Color/bg/surface",
+        "collection": "Component Tokens",
+        "scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL"
+        ],
+        "target": "Component Tokens / Color/Neutral/Neutral-0",
+        "chain": [
+          "Component Tokens / Color/Neutral/Neutral-0"
+        ],
+        "resolved": {
+          "hex": "#FFFFFF",
+          "alpha": 1
+        }
+      },
+      {
+        "path": "Color/bg/subtle",
+        "collection": "Component Tokens",
+        "scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL"
+        ],
+        "target": "Component Tokens / Color/Neutral/Neutral-100",
+        "chain": [
+          "Component Tokens / Color/Neutral/Neutral-100"
+        ],
+        "resolved": {
+          "hex": "#D8DBDE",
+          "alpha": 1
+        }
+      },
+      {
+        "path": "Color/bg/primary",
+        "collection": "Component Tokens",
+        "scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL"
+        ],
+        "target": "Component Tokens / Color/Secondary/Secondary-500",
+        "chain": [
+          "Component Tokens / Color/Secondary/Secondary-500"
+        ],
+        "resolved": {
+          "hex": "#408EFB",
+          "alpha": 1
+        }
+      },
+      {
+        "path": "Color/bg/primary-subtle",
+        "collection": "Component Tokens",
+        "scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL"
+        ],
+        "target": "Component Tokens / Color/Secondary/Secondary-50",
+        "chain": [
+          "Component Tokens / Color/Secondary/Secondary-50"
+        ],
+        "resolved": {
+          "hex": "#ECF4FF",
+          "alpha": 1
+        }
+      },
+      {
+        "path": "Color/bg/danger",
+        "collection": "Component Tokens",
+        "scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL"
+        ],
+        "target": "Component Tokens / Color/Other Color/Red-500",
+        "chain": [
+          "Component Tokens / Color/Other Color/Red-500"
+        ],
+        "resolved": {
+          "hex": "#D73A49",
+          "alpha": 1
+        }
+      },
+      {
+        "path": "Color/bg/disabled",
+        "collection": "Component Tokens",
+        "scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL"
+        ],
+        "target": "Component Tokens / Color/Neutral/Neutral-200",
+        "chain": [
+          "Component Tokens / Color/Neutral/Neutral-200"
+        ],
+        "resolved": {
+          "hex": "#C5CACD",
+          "alpha": 1
+        }
+      },
+      {
+        "path": "Color/bg/inverse",
+        "collection": "Component Tokens",
+        "scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL"
+        ],
+        "target": "Component Tokens / Color/Neutral/Neutral-900",
+        "chain": [
+          "Component Tokens / Color/Neutral/Neutral-900"
+        ],
+        "resolved": {
+          "hex": "#363A3E",
+          "alpha": 1
+        }
+      },
+      {
+        "path": "Color/bg/success-subtle",
+        "collection": "Component Tokens",
+        "scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL"
+        ],
+        "target": "Component Tokens / Color/Other Color/Green-50",
+        "chain": [
+          "Component Tokens / Color/Other Color/Green-50"
+        ],
+        "resolved": {
+          "hex": "#E6FFED",
+          "alpha": 1
+        }
+      },
+      {
+        "path": "Color/bg/error-subtle",
+        "collection": "Component Tokens",
+        "scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL"
+        ],
+        "target": "Component Tokens / Color/Other Color/Red-50",
+        "chain": [
+          "Component Tokens / Color/Other Color/Red-50"
+        ],
+        "resolved": {
+          "hex": "#FBEBED",
+          "alpha": 1
+        }
+      },
+      {
+        "path": "Color/bg/warning-subtle",
+        "collection": "Component Tokens",
+        "scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL"
+        ],
+        "target": "Component Tokens / Color/Other Color/Amber-50",
+        "chain": [
+          "Component Tokens / Color/Other Color/Amber-50"
+        ],
+        "resolved": {
+          "hex": "#FFFBEB",
+          "alpha": 1
+        }
+      },
+      {
+        "path": "Color/bg/info-subtle",
+        "collection": "Component Tokens",
+        "scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL"
+        ],
+        "target": "Component Tokens / Color/Secondary/Secondary-50",
+        "chain": [
+          "Component Tokens / Color/Secondary/Secondary-50"
+        ],
+        "resolved": {
+          "hex": "#ECF4FF",
+          "alpha": 1
+        }
+      },
+      {
+        "path": "Color/text/primary",
+        "collection": "Component Tokens",
+        "scopes": [
+          "TEXT_FILL"
+        ],
+        "target": "Component Tokens / Color/Neutral/Neutral-900",
+        "chain": [
+          "Component Tokens / Color/Neutral/Neutral-900"
+        ],
+        "resolved": {
+          "hex": "#363A3E",
+          "alpha": 1
+        }
+      },
+      {
+        "path": "Color/text/secondary",
+        "collection": "Component Tokens",
+        "scopes": [
+          "TEXT_FILL"
+        ],
+        "target": "Component Tokens / Color/Neutral/Neutral-500",
+        "chain": [
+          "Component Tokens / Color/Neutral/Neutral-500"
+        ],
+        "resolved": {
+          "hex": "#808B93",
+          "alpha": 1
+        }
+      },
+      {
+        "path": "Color/text/on-primary",
+        "collection": "Component Tokens",
+        "scopes": [
+          "TEXT_FILL"
+        ],
+        "target": "Component Tokens / Color/Neutral/Neutral-0",
+        "chain": [
+          "Component Tokens / Color/Neutral/Neutral-0"
+        ],
+        "resolved": {
+          "hex": "#FFFFFF",
+          "alpha": 1
+        }
+      },
+      {
+        "path": "Color/text/brand",
+        "collection": "Component Tokens",
+        "scopes": [
+          "TEXT_FILL"
+        ],
+        "target": "Component Tokens / Color/Secondary/Secondary-500",
+        "chain": [
+          "Component Tokens / Color/Secondary/Secondary-500"
+        ],
+        "resolved": {
+          "hex": "#408EFB",
+          "alpha": 1
+        }
+      },
+      {
+        "path": "Color/text/danger",
+        "collection": "Component Tokens",
+        "scopes": [
+          "TEXT_FILL"
+        ],
+        "target": "Component Tokens / Color/Other Color/Red-500",
+        "chain": [
+          "Component Tokens / Color/Other Color/Red-500"
+        ],
+        "resolved": {
+          "hex": "#D73A49",
+          "alpha": 1
+        }
+      },
+      {
+        "path": "Color/text/disabled",
+        "collection": "Component Tokens",
+        "scopes": [
+          "TEXT_FILL"
+        ],
+        "target": "Component Tokens / Color/Neutral/Neutral-300",
+        "chain": [
+          "Component Tokens / Color/Neutral/Neutral-300"
+        ],
+        "resolved": {
+          "hex": "#AAB1B7",
+          "alpha": 1
+        }
+      },
+      {
+        "path": "Color/text/success",
+        "collection": "Component Tokens",
+        "scopes": [
+          "TEXT_FILL"
+        ],
+        "target": "Component Tokens / Color/Other Color/Green-600",
+        "chain": [
+          "Component Tokens / Color/Other Color/Green-600"
+        ],
+        "resolved": {
+          "hex": "#15803D",
+          "alpha": 1
+        }
+      },
+      {
+        "path": "Color/text/warning",
+        "collection": "Component Tokens",
+        "scopes": [
+          "TEXT_FILL"
+        ],
+        "target": "Component Tokens / Color/Other Color/Amber-600",
+        "chain": [
+          "Component Tokens / Color/Other Color/Amber-600"
+        ],
+        "resolved": {
+          "hex": "#B45309",
+          "alpha": 1
+        }
+      },
+      {
+        "path": "Color/text/info",
+        "collection": "Component Tokens",
+        "scopes": [
+          "TEXT_FILL"
+        ],
+        "target": "Component Tokens / Color/Secondary/Secondary-900",
+        "chain": [
+          "Component Tokens / Color/Secondary/Secondary-900"
+        ],
+        "resolved": {
+          "hex": "#1B3C69",
+          "alpha": 1
+        }
+      },
+      {
+        "path": "Color/text/on-inverse",
+        "collection": "Component Tokens",
+        "scopes": [
+          "TEXT_FILL"
+        ],
+        "target": "Component Tokens / Color/Neutral/Neutral-0",
+        "chain": [
+          "Component Tokens / Color/Neutral/Neutral-0"
+        ],
+        "resolved": {
+          "hex": "#FFFFFF",
+          "alpha": 1
+        }
+      },
+      {
+        "path": "Color/border/default",
+        "collection": "Component Tokens",
+        "scopes": [
+          "STROKE_COLOR"
+        ],
+        "target": "Component Tokens / Color/Neutral/Neutral-200",
+        "chain": [
+          "Component Tokens / Color/Neutral/Neutral-200"
+        ],
+        "resolved": {
+          "hex": "#C5CACD",
+          "alpha": 1
+        }
+      },
+      {
+        "path": "Color/border/strong",
+        "collection": "Component Tokens",
+        "scopes": [
+          "STROKE_COLOR"
+        ],
+        "target": "Component Tokens / Color/Neutral/Neutral-300",
+        "chain": [
+          "Component Tokens / Color/Neutral/Neutral-300"
+        ],
+        "resolved": {
+          "hex": "#AAB1B7",
+          "alpha": 1
+        }
+      },
+      {
+        "path": "Color/border/focus",
+        "collection": "Component Tokens",
+        "scopes": [
+          "STROKE_COLOR"
+        ],
+        "target": "Component Tokens / Color/Secondary/Secondary-500",
+        "chain": [
+          "Component Tokens / Color/Secondary/Secondary-500"
+        ],
+        "resolved": {
+          "hex": "#408EFB",
+          "alpha": 1
+        }
+      },
+      {
+        "path": "Color/border/danger",
+        "collection": "Component Tokens",
+        "scopes": [
+          "STROKE_COLOR"
+        ],
+        "target": "Component Tokens / Color/Other Color/Red-500",
+        "chain": [
+          "Component Tokens / Color/Other Color/Red-500"
+        ],
+        "resolved": {
+          "hex": "#D73A49",
+          "alpha": 1
+        }
+      }
+    ],
+    "fonts": [
+      {
+        "path": "Font",
+        "collection": "Font Family",
+        "modes": {
+          "中文": "Noto Sans TC",
+          "英文": "Inter",
+          "程式碼、ID、API KEY 顯示": "JetBrains Mono"
+        },
+        "defaultMode": "中文"
+      }
+    ],
+    "fontFamilies": [
+      {
+        "role": "中文",
+        "family": "Noto Sans TC",
+        "source": "Font Family / Font（中文）"
+      },
+      {
+        "role": "英文",
+        "family": "Inter",
+        "source": "Font Family / Font（英文）"
+      },
+      {
+        "role": "等寬",
+        "family": "JetBrains Mono",
+        "source": "Font Family / Font（程式碼、ID、API KEY 顯示）"
+      }
+    ],
+    "typeScale": [
+      {
+        "name": "Title / XL",
+        "collection": "Typography Scale",
+        "source": "Title/XL",
+        "size": 24,
+        "weight": 600,
+        "lineHeight": 36,
+        "letterSpacing": -0.02
+      },
+      {
+        "name": "Title / M",
+        "collection": "Typography Scale",
+        "source": "Title/M",
+        "size": 18,
+        "weight": 500,
+        "lineHeight": 26,
+        "letterSpacing": 0
+      },
+      {
+        "name": "Title / S",
+        "collection": "Typography Scale",
+        "source": "Title/S",
+        "size": 16,
+        "weight": 500,
+        "lineHeight": 24,
+        "letterSpacing": 0
+      },
+      {
+        "name": "Body / L",
+        "collection": "Typography Scale",
+        "source": "Body/L",
+        "size": 16,
+        "weight": 400,
+        "lineHeight": 24,
+        "letterSpacing": 0
+      },
+      {
+        "name": "Title / XS",
+        "collection": "Typography Scale",
+        "source": "Title/XS",
+        "size": 14,
+        "weight": 500,
+        "lineHeight": 20,
+        "letterSpacing": 0
+      },
+      {
+        "name": "Body / M",
+        "collection": "Typography Scale",
+        "source": "Body/M",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": 20,
+        "letterSpacing": 0
+      },
+      {
+        "name": "Label / M",
+        "collection": "Typography Scale",
+        "source": "Label/M",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": 20,
+        "letterSpacing": 0
+      },
+      {
+        "name": "Body / S",
+        "collection": "Typography Scale",
+        "source": "Body/S",
+        "size": 12,
+        "weight": 400,
+        "lineHeight": 18,
+        "letterSpacing": 0.01
+      },
+      {
+        "name": "Label / S",
+        "collection": "Typography Scale",
+        "source": "Label/S",
+        "size": 10,
+        "weight": 400,
+        "lineHeight": 16,
+        "letterSpacing": 0
+      }
+    ],
+    "radius": [
+      {
+        "path": "radius/0",
+        "collection": "Component Tokens",
+        "group": "radius",
+        "name": "0",
+        "value": 0,
+        "unit": null,
+        "scopes": [
+          "CORNER_RADIUS"
+        ],
+        "modes": {
+          "Default": {
+            "kind": "number",
+            "value": 0,
+            "unit": null,
+            "raw": "0"
+          }
+        }
+      },
+      {
+        "path": "radius/4",
+        "collection": "Component Tokens",
+        "group": "radius",
+        "name": "4",
+        "value": 4,
+        "unit": null,
+        "scopes": [
+          "CORNER_RADIUS"
+        ],
+        "modes": {
+          "Default": {
+            "kind": "number",
+            "value": 4,
+            "unit": null,
+            "raw": "4"
+          }
+        }
+      },
+      {
+        "path": "radius/8",
+        "collection": "Component Tokens",
+        "group": "radius",
+        "name": "8",
+        "value": 8,
+        "unit": null,
+        "scopes": [
+          "CORNER_RADIUS"
+        ],
+        "modes": {
+          "Default": {
+            "kind": "number",
+            "value": 8,
+            "unit": null,
+            "raw": "8"
+          }
+        }
+      },
+      {
+        "path": "radius/12",
+        "collection": "Component Tokens",
+        "group": "radius",
+        "name": "12",
+        "value": 12,
+        "unit": null,
+        "scopes": [
+          "CORNER_RADIUS"
+        ],
+        "modes": {
+          "Default": {
+            "kind": "number",
+            "value": 12,
+            "unit": null,
+            "raw": "12"
+          }
+        }
+      },
+      {
+        "path": "radius/16",
+        "collection": "Component Tokens",
+        "group": "radius",
+        "name": "16",
+        "value": 16,
+        "unit": null,
+        "scopes": [
+          "CORNER_RADIUS"
+        ],
+        "modes": {
+          "Default": {
+            "kind": "number",
+            "value": 16,
+            "unit": null,
+            "raw": "16"
+          }
+        }
+      },
+      {
+        "path": "radius/999",
+        "collection": "Component Tokens",
+        "group": "radius",
+        "name": "999",
+        "value": 999,
+        "unit": null,
+        "scopes": [
+          "CORNER_RADIUS"
+        ],
+        "modes": {
+          "Default": {
+            "kind": "number",
+            "value": 999,
+            "unit": null,
+            "raw": "999"
+          }
+        }
+      }
+    ],
+    "spacing": [
+      {
+        "path": "spacing/padding/0",
+        "collection": "Component Tokens",
+        "group": "spacing/padding",
+        "name": "0",
+        "value": 0,
+        "unit": null,
+        "scopes": [
+          "GAP"
+        ],
+        "modes": {
+          "Default": {
+            "kind": "number",
+            "value": 0,
+            "unit": null,
+            "raw": "0"
+          }
+        }
+      },
+      {
+        "path": "spacing/padding/4",
+        "collection": "Component Tokens",
+        "group": "spacing/padding",
+        "name": "4",
+        "value": 4,
+        "unit": null,
+        "scopes": [
+          "GAP"
+        ],
+        "modes": {
+          "Default": {
+            "kind": "number",
+            "value": 4,
+            "unit": null,
+            "raw": "4"
+          }
+        }
+      },
+      {
+        "path": "spacing/padding/8",
+        "collection": "Component Tokens",
+        "group": "spacing/padding",
+        "name": "8",
+        "value": 8,
+        "unit": null,
+        "scopes": [
+          "GAP"
+        ],
+        "modes": {
+          "Default": {
+            "kind": "number",
+            "value": 8,
+            "unit": null,
+            "raw": "8"
+          }
+        }
+      },
+      {
+        "path": "spacing/padding/12",
+        "collection": "Component Tokens",
+        "group": "spacing/padding",
+        "name": "12",
+        "value": 12,
+        "unit": null,
+        "scopes": [
+          "GAP"
+        ],
+        "modes": {
+          "Default": {
+            "kind": "number",
+            "value": 12,
+            "unit": null,
+            "raw": "12"
+          }
+        }
+      },
+      {
+        "path": "spacing/padding/16",
+        "collection": "Component Tokens",
+        "group": "spacing/padding",
+        "name": "16",
+        "value": 16,
+        "unit": null,
+        "scopes": [
+          "GAP"
+        ],
+        "modes": {
+          "Default": {
+            "kind": "number",
+            "value": 16,
+            "unit": null,
+            "raw": "16"
+          }
+        }
+      },
+      {
+        "path": "spacing/padding/20",
+        "collection": "Component Tokens",
+        "group": "spacing/padding",
+        "name": "20",
+        "value": 20,
+        "unit": null,
+        "scopes": [
+          "GAP"
+        ],
+        "modes": {
+          "Default": {
+            "kind": "number",
+            "value": 20,
+            "unit": null,
+            "raw": "20"
+          }
+        }
+      },
+      {
+        "path": "spacing/padding/24",
+        "collection": "Component Tokens",
+        "group": "spacing/padding",
+        "name": "24",
+        "value": 24,
+        "unit": null,
+        "scopes": [
+          "GAP"
+        ],
+        "modes": {
+          "Default": {
+            "kind": "number",
+            "value": 24,
+            "unit": null,
+            "raw": "24"
+          }
+        }
+      },
+      {
+        "path": "spacing/padding/28",
+        "collection": "Component Tokens",
+        "group": "spacing/padding",
+        "name": "28",
+        "value": 28,
+        "unit": null,
+        "scopes": [
+          "GAP"
+        ],
+        "modes": {
+          "Default": {
+            "kind": "number",
+            "value": 28,
+            "unit": null,
+            "raw": "28"
+          }
+        }
+      },
+      {
+        "path": "spacing/gap/0",
+        "collection": "Component Tokens",
+        "group": "spacing/gap",
+        "name": "0",
+        "value": 0,
+        "unit": null,
+        "scopes": [
+          "GAP"
+        ],
+        "modes": {
+          "Default": {
+            "kind": "number",
+            "value": 0,
+            "unit": null,
+            "raw": "0"
+          }
+        }
+      },
+      {
+        "path": "spacing/gap/4",
+        "collection": "Component Tokens",
+        "group": "spacing/gap",
+        "name": "4",
+        "value": 4,
+        "unit": null,
+        "scopes": [
+          "GAP"
+        ],
+        "modes": {
+          "Default": {
+            "kind": "number",
+            "value": 4,
+            "unit": null,
+            "raw": "4"
+          }
+        }
+      },
+      {
+        "path": "spacing/gap/8",
+        "collection": "Component Tokens",
+        "group": "spacing/gap",
+        "name": "8",
+        "value": 8,
+        "unit": null,
+        "scopes": [
+          "GAP"
+        ],
+        "modes": {
+          "Default": {
+            "kind": "number",
+            "value": 8,
+            "unit": null,
+            "raw": "8"
+          }
+        }
+      },
+      {
+        "path": "spacing/gap/12",
+        "collection": "Component Tokens",
+        "group": "spacing/gap",
+        "name": "12",
+        "value": 12,
+        "unit": null,
+        "scopes": [
+          "GAP"
+        ],
+        "modes": {
+          "Default": {
+            "kind": "number",
+            "value": 12,
+            "unit": null,
+            "raw": "12"
+          }
+        }
+      },
+      {
+        "path": "spacing/gap/16",
+        "collection": "Component Tokens",
+        "group": "spacing/gap",
+        "name": "16",
+        "value": 16,
+        "unit": null,
+        "scopes": [
+          "GAP"
+        ],
+        "modes": {
+          "Default": {
+            "kind": "number",
+            "value": 16,
+            "unit": null,
+            "raw": "16"
+          }
+        }
+      },
+      {
+        "path": "spacing/gap/20",
+        "collection": "Component Tokens",
+        "group": "spacing/gap",
+        "name": "20",
+        "value": 20,
+        "unit": null,
+        "scopes": [
+          "GAP"
+        ],
+        "modes": {
+          "Default": {
+            "kind": "number",
+            "value": 20,
+            "unit": null,
+            "raw": "20"
+          }
+        }
+      }
+    ],
+    "defaultModes": {
+      "Font Family": "中文"
+    },
+    "brandCandidates": [
+      {
+        "hex": "#408EFB",
+        "tokens": [
+          "Component Tokens / Color/Secondary/Secondary-500"
+        ],
+        "score": 10.5,
+        "reasons": [
+          "語意別名 `Color/bg/primary` 指向此色（主要底色／主要動作色）",
+          "語意別名 `Color/text/brand` 指向此色（名稱含 brand）",
+          "語意別名 `Color/border/focus` 指向此色（焦點／強調）",
+          "位於 `Color/Secondary` 群組的基準階（群組名稱只作線索）",
+          "與 Logo 用色 #3F8EFC 幾乎相同（ΔE 0.56，肉眼難辨）"
+        ]
+      },
+      {
+        "hex": "#363A3E",
+        "tokens": [
+          "Component Tokens / Color/Neutral/Neutral-900"
+        ],
+        "score": 1,
+        "reasons": [
+          "語意別名 `Color/text/primary` 指向此色（在 text 中通常指主要層級，未必是品牌色）"
+        ]
+      },
+      {
+        "hex": "#6188B5",
+        "tokens": [
+          "Component Tokens / Color/Primary/Primary-500"
+        ],
+        "score": 1,
+        "reasons": [
+          "位於 `Color/Primary` 群組的基準階（群組名稱只作線索）"
+        ]
+      }
+    ],
+    "brandPrimary": {
+      "decided": false,
+      "note": "來源未明確定義「品牌主色」。候選色僅供確認，須由使用者核准。"
+    },
+    "logoColourMatches": [
+      {
+        "logoHex": "#3F8EFC",
+        "token": "Color/Secondary/Secondary-500",
+        "hex": "#408EFB",
+        "deltaE": 0.56
+      }
+    ],
+    "notes": [
+      "字距數值（-0.02、0.01）未標單位，數值很小，推測為 em（例如 -0.02 = -2%）。需確認。"
+    ]
+  },
+  "brief": null
+}

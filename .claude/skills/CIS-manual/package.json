@@ -1,0 +1,11 @@
+{
+  "name": "cis-manual-skill",
+  "private": true,
+  "description": "Claude Code Skill：由 Logo SVG 與 Design System 產生繁體中文 CIS 識別手冊（基本系統）",
+  "scripts": {
+    "test": "node tests/run-tests.cjs"
+  },
+  "dependencies": {
+    "playwright": "^1.48.0"
+  }
+}

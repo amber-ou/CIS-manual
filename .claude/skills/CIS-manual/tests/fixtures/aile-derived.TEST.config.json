@@ -1,0 +1,239 @@
+{
+  "status": "approved",
+  "_test": "測試用答案（TEST ONLY）：模擬使用者回覆，不代表品牌方核准。正式手冊請使用 brands/<品牌>/brand.config.json。",
+  "meta": {
+    "brandName": "Aile",
+    "brandNameEn": "Aile",
+    "manualTitle": "【測試】Aile 品牌識別系統指導手冊（含衍生圖形標誌）",
+    "manualTitleEn": "Aile Brand Identity Guidelines",
+    "version": "1.0",
+    "date": "2026.12"
+  },
+  "concept": null,
+  "logos": [
+    {
+      "id": "primary",
+      "file": "Aile_logo_icon.svg",
+      "name": "主標誌（橫式組合）",
+      "usage": "網站、App、簡報、文件與一般印刷品",
+      "approved": true
+    },
+    {
+      "id": "symbol",
+      "file": "Aile_logo_icon.svg",
+      "crop": {
+        "cluster": 0
+      },
+      "name": "圖形標誌（衍生）",
+      "usage": "App 圖示、社群頭像、16–48 px 小尺寸",
+      "approved": true
+    }
+  ],
+  "colors": {
+    "primary": {
+      "name": "品牌主色",
+      "role": "Aile Blue",
+      "hex": "#408EFB",
+      "token": "Component Tokens / Color/Secondary/Secondary-500",
+      "aliases": [
+        "bg/primary",
+        "text/brand",
+        "border/focus"
+      ]
+    },
+    "secondary": [
+      {
+        "name": "深藍",
+        "role": "資訊文字",
+        "hex": "#1B3C69",
+        "token": "Component Tokens / Color/Secondary/Secondary-900",
+        "aliases": [
+          "text/info"
+        ]
+      },
+      {
+        "name": "深灰",
+        "role": "主要文字／深色底",
+        "hex": "#363A3E",
+        "token": "Component Tokens / Color/Neutral/Neutral-900",
+        "aliases": [
+          "text/primary",
+          "bg/inverse"
+        ]
+      },
+      {
+        "name": "淺灰",
+        "role": "頁面底色",
+        "hex": "#F2F3F4",
+        "token": "Component Tokens / Color/Neutral/Neutral-50",
+        "aliases": [
+          "bg/canvas"
+        ]
+      }
+    ],
+    "logoColourNote": "Logo 檔使用 #3F8EFC，與 Secondary-500 #408EFB 差異極小（ΔE 0.56）。以 #408EFB 為標準色碼，建議日後統一 Logo 檔。",
+    "sourceRamp": {
+      "title": "Color / Secondary",
+      "colors": [
+        {
+          "name": "50",
+          "hex": "#ECF4FF"
+        },
+        {
+          "name": "75",
+          "hex": "#DAEBFF"
+        },
+        {
+          "name": "100",
+          "hex": "#C4DCFE"
+        },
+        {
+          "name": "150",
+          "hex": "#B7D8FF"
+        },
+        {
+          "name": "500",
+          "hex": "#408EFB"
+        },
+        {
+          "name": "600",
+          "hex": "#3A81E4"
+        },
+        {
+          "name": "850",
+          "hex": "#213F66"
+        },
+        {
+          "name": "900",
+          "hex": "#1B3C69"
+        }
+      ]
+    }
+  },
+  "print": null,
+  "versions": {
+    "fullColor": true,
+    "reverse": {
+      "name": "白色反白版",
+      "hex": "#FFFFFF"
+    },
+    "monoDark": null
+  },
+  "backgrounds": [
+    {
+      "name": "白色",
+      "hex": "#FFFFFF",
+      "token": "bg/surface"
+    },
+    {
+      "name": "淺灰底",
+      "hex": "#F2F3F4",
+      "token": "bg/canvas"
+    },
+    {
+      "name": "品牌主色底",
+      "hex": "#408EFB",
+      "token": "bg/primary"
+    },
+    {
+      "name": "深色底",
+      "hex": "#363A3E",
+      "token": "bg/inverse"
+    }
+  ],
+  "clearSpace": {
+    "ratioOfHeight": 0.25,
+    "label": "X = 標誌高度 H × 1/4"
+  },
+  "minSize": [
+    {
+      "logo": "primary",
+      "dimension": "width",
+      "digitalPx": 80,
+      "printMm": 19
+    },
+    {
+      "logo": "symbol",
+      "dimension": "height",
+      "digitalPx": 16,
+      "printMm": 5
+    }
+  ],
+  "typography": {
+    "fonts": [
+      {
+        "role": "中文",
+        "family": "Noto Sans TC",
+        "source": "Font Family / Font（中文）"
+      },
+      {
+        "role": "英文",
+        "family": "Inter",
+        "source": "Font Family / Font（英文）"
+      }
+    ],
+    "letterSpacingUnit": "em",
+    "scale": [
+      {
+        "name": "Title / XL",
+        "size": 24,
+        "lineHeight": 36,
+        "weight": 600,
+        "letterSpacing": -0.02
+      },
+      {
+        "name": "Title / M",
+        "size": 18,
+        "lineHeight": 26,
+        "weight": 500,
+        "letterSpacing": 0
+      },
+      {
+        "name": "Title / S",
+        "size": 16,
+        "lineHeight": 24,
+        "weight": 500,
+        "letterSpacing": 0
+      },
+      {
+        "name": "Body / L",
+        "size": 16,
+        "lineHeight": 24,
+        "weight": 400,
+        "letterSpacing": 0
+      },
+      {
+        "name": "Body / M",
+        "size": 14,
+        "lineHeight": 20,
+        "weight": 400,
+        "letterSpacing": 0
+      },
+      {
+        "name": "Label / S",
+        "size": 10,
+        "lineHeight": 16,
+        "weight": 400,
+        "letterSpacing": 0
+      }
+    ]
+  },
+  "supportGraphics": null,
+  "misuse": [
+    "stretch",
+    "recolor",
+    "rotate",
+    "clearspace",
+    "effects",
+    "contrast",
+    "rearrange",
+    "frame",
+    "crop"
+  ],
+  "sourceFiles": {
+    "designSystem": "AilePro Library(1).md",
+    "logos": [
+      "Aile_logo_icon.svg"
+    ]
+  }
+}

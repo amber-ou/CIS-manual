@@ -1,0 +1,4 @@
+node_modules/
+.claude/skills/CIS-manual/node_modules/
+brands/*/previews/
+*.export-check.json

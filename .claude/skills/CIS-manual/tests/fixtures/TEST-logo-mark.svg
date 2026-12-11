@@ -1,0 +1,5 @@
+<!-- 測試用 SVG（TEST ONLY）：非任何真實品牌。圖形標誌（無字標）。 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" width="140" height="140">
+  <circle cx="60" cy="80" r="60" fill="#0F766E"/>
+  <rect x="50" y="0" width="90" height="90" rx="10" fill="#F59E0B"/>
+</svg>

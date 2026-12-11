@@ -1,0 +1,227 @@
+{
+  "status": "approved",
+  "_test": "測試用答案（TEST ONLY）：以測試用 SVG 驗證「多款核准 Logo」流程，非任何真實品牌。",
+  "meta": {
+    "brandName": "TESTMARK",
+    "brandNameEn": "TESTMARK",
+    "manualTitle": "【測試】TESTMARK 品牌識別系統指導手冊",
+    "manualTitleEn": "TESTMARK Brand Identity Guidelines (TEST)",
+    "version": "0.1",
+    "date": "2026.12"
+  },
+  "concept": {
+    "paragraphs": [
+      "【測試文字】此段為測試用的設計理念，驗證「使用者提供品牌說明」時概念頁的排版。",
+      "【測試文字】第二段落，用於確認多段文字的行距與段距。"
+    ]
+  },
+  "logos": [
+    {
+      "id": "primary",
+      "file": "TEST-logo-horizontal.svg",
+      "name": "橫式組合",
+      "usage": "網站頁首、簡報、文件抬頭",
+      "approved": true
+    },
+    {
+      "id": "vertical",
+      "file": "TEST-logo-vertical.svg",
+      "name": "直式組合",
+      "usage": "海報、直式看板、社群封面",
+      "approved": true
+    },
+    {
+      "id": "mark",
+      "file": "TEST-logo-mark.svg",
+      "name": "圖形標誌",
+      "usage": "App 圖示、社群頭像、小尺寸",
+      "approved": true
+    }
+  ],
+  "colors": {
+    "primary": {
+      "name": "品牌主色",
+      "role": "Teal 700",
+      "hex": "#0F766E",
+      "token": "color/teal/700",
+      "aliases": [
+        "semantic/bg/primary",
+        "semantic/text/brand"
+      ],
+      "cmyk": [
+        87,
+        0,
+        7,
+        54
+      ]
+    },
+    "secondary": [
+      {
+        "name": "輔助色",
+        "role": "強調",
+        "hex": "#F59E0B",
+        "token": "color/amber/500",
+        "aliases": [
+          "semantic/accent"
+        ],
+        "cmyk": [
+          0,
+          35,
+          95,
+          4
+        ]
+      },
+      {
+        "name": "深色",
+        "role": "文字／深色底",
+        "hex": "#111827",
+        "token": "color/gray/900",
+        "aliases": [
+          "semantic/text/primary",
+          "semantic/bg/inverse"
+        ]
+      }
+    ],
+    "logoColourNote": null,
+    "sourceRamp": {
+      "title": "color / teal",
+      "colors": [
+        {
+          "name": "500",
+          "hex": "#14B8A6"
+        },
+        {
+          "name": "700",
+          "hex": "#0F766E"
+        },
+        {
+          "name": "900",
+          "hex": "#134E4A"
+        }
+      ]
+    }
+  },
+  "print": {
+    "mode": "approx"
+  },
+  "versions": {
+    "fullColor": true,
+    "reverse": {
+      "name": "反白版",
+      "hex": "#FFFFFF"
+    },
+    "monoDark": {
+      "name": "深色單色版",
+      "hex": "#111827"
+    }
+  },
+  "backgrounds": [
+    {
+      "name": "白色",
+      "hex": "#FFFFFF",
+      "token": "bg/surface"
+    },
+    {
+      "name": "淺灰",
+      "hex": "#F9FAFB",
+      "token": "bg/canvas"
+    },
+    {
+      "name": "品牌主色",
+      "hex": "#0F766E",
+      "token": "bg/primary"
+    },
+    {
+      "name": "強調色",
+      "hex": "#F59E0B",
+      "token": "accent"
+    },
+    {
+      "name": "深色",
+      "hex": "#111827",
+      "token": "bg/inverse"
+    }
+  ],
+  "clearSpace": {
+    "ratioOfHeight": 0.5,
+    "label": "X = 標誌高度 H × 1/2"
+  },
+  "minSize": [
+    {
+      "logo": "primary",
+      "dimension": "width",
+      "digitalPx": 110,
+      "printMm": 26
+    },
+    {
+      "logo": "vertical",
+      "dimension": "height",
+      "digitalPx": 48,
+      "printMm": 12
+    },
+    {
+      "logo": "mark",
+      "dimension": "height",
+      "digitalPx": 16,
+      "printMm": 5
+    }
+  ],
+  "typography": {
+    "fonts": [
+      {
+        "role": "中文",
+        "family": "Noto Sans TC",
+        "source": "font/family/zh"
+      },
+      {
+        "role": "英文",
+        "family": "Inter",
+        "source": "font/family/en"
+      }
+    ],
+    "letterSpacingUnit": "px",
+    "scale": [
+      {
+        "name": "typography / heading",
+        "size": 28,
+        "lineHeight": 36,
+        "weight": 600,
+        "letterSpacing": 0
+      },
+      {
+        "name": "typography / body",
+        "size": 15,
+        "lineHeight": 24,
+        "weight": 400,
+        "letterSpacing": 0
+      },
+      {
+        "name": "typography / caption",
+        "size": 12,
+        "lineHeight": 18,
+        "weight": 400,
+        "letterSpacing": 0
+      }
+    ]
+  },
+  "supportGraphics": null,
+  "misuse": [
+    "stretch",
+    "recolor",
+    "rotate",
+    "clearspace",
+    "effects",
+    "contrast",
+    "rearrange",
+    "frame",
+    "crop"
+  ],
+  "sourceFiles": {
+    "designSystem": "TEST-design-system.tokens.json",
+    "logos": [
+      "TEST-logo-horizontal.svg",
+      "TEST-logo-vertical.svg",
+      "TEST-logo-mark.svg"
+    ]
+  }
+}
