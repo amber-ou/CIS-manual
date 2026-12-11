@@ -1,0 +1,96 @@
+{
+  "builtAt": "2026-12-11T03:48:08.280Z",
+  "config": "../brand.config.json",
+  "pages": 13,
+  "sections": [
+    {
+      "no": "1.01",
+      "zh": "標誌概念",
+      "pages": 1,
+      "start": 3
+    },
+    {
+      "no": "1.02",
+      "zh": "標誌型態與組合",
+      "pages": 1,
+      "start": 4
+    },
+    {
+      "no": "1.03",
+      "zh": "標誌比例",
+      "pages": 1,
+      "start": 5
+    },
+    {
+      "no": "1.04",
+      "zh": "安全留白",
+      "pages": 1,
+      "start": 6
+    },
+    {
+      "no": "1.05",
+      "zh": "最小使用尺寸",
+      "pages": 1,
+      "start": 7
+    },
+    {
+      "no": "1.06",
+      "zh": "色彩計畫",
+      "pages": 1,
+      "start": 8
+    },
+    {
+      "no": "1.07",
+      "zh": "標誌色彩與背景應用",
+      "pages": 1,
+      "start": 9
+    },
+    {
+      "no": "1.08",
+      "zh": "品牌指定字體",
+      "pages": 2,
+      "start": 10
+    },
+    {
+      "no": "1.09",
+      "zh": "標誌錯誤使用",
+      "pages": 1,
+      "start": 12
+    },
+    {
+      "no": "",
+      "zh": "檔案與來源",
+      "pages": 1,
+      "start": 13
+    }
+  ],
+  "logos": [
+    {
+      "id": "primary",
+      "file": "Aile_logo_icon.svg",
+      "aspect": 3.0885,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "x1": 926.538,
+        "y1": 300,
+        "width": 926.538,
+        "height": 300
+      }
+    }
+  ],
+  "fonts": [
+    {
+      "family": "Noto Sans TC",
+      "ok": true,
+      "kind": "static",
+      "files": 324
+    },
+    {
+      "family": "Inter",
+      "ok": true,
+      "kind": "static",
+      "files": 21
+    }
+  ]
+}

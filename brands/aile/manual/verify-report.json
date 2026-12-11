@@ -1,0 +1,219 @@
+{
+  "file": "brands/aile/manual/AilePro_CIS_Manual.pdf",
+  "pages": 13,
+  "pageSizesPt": [
+    [
+      841.9,
+      595.0
+    ]
+  ],
+  "fonts": [
+    {
+      "name": "/AAAAAA+Inter-Medium",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/ABAAAA+NotoSansTCThin-Medium",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/BAAAAA+NotoSansTCThin-Medium",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/BBAAAA+NotoSansTCThin-Regular",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/CAAAAA+NotoSansTCThin-Medium",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/CBAAAA+Inter-SemiBold",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/DAAAAA+NotoSansTCThin-Medium",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/DBAAAA+NotoSansTCThin-SemiBold",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/EAAAAA+Inter-Regular",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/EBAAAA+NotoSansTCThin-SemiBold",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/FAAAAA+NotoSansTCThin-Regular",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/FBAAAA+NotoSansTCThin-SemiBold",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/GAAAAA+NotoSansTCThin-Regular",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/GBAAAA+NotoSansTCThin-Medium",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/HAAAAA+NotoSansTCThin-Regular",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/HBAAAA+NotoSansTCThin-Regular",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/IAAAAA+NotoSansTCThin-Regular",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/IBAAAA+NotoSansTCThin-SemiBold",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/JAAAAA+NotoSansTCThin-Regular",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/JBAAAA+NotoSansTCThin-SemiBold",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/KAAAAA+NotoSansTCThin-Regular",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/KBAAAA+NotoSansTCThin-Regular",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/LAAAAA+NotoSansTCThin-Regular",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/LBAAAA+NotoSansTCThin-Regular",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/MAAAAA+NotoSansTCThin-Regular",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/MBAAAA+NotoSansTCThin-SemiBold",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/NAAAAA+NotoSansTCThin-Regular",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/OAAAAA+NotoSansTCThin-Regular",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/PAAAAA+NotoSansTCThin-Medium",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/QAAAAA+NotoSansTCThin-Medium",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/RAAAAA+NotoSansTCThin-Medium",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/SAAAAA+NotoSansTCThin-Regular",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/TAAAAA+NotoSansTCThin-Medium",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/UAAAAA+NotoSansTCThin-Regular",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/VAAAAA+NotoSansTCThin-Regular",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/WAAAAA+NotoSansTCThin-Regular",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/XAAAAA+NotoSansTCThin-Medium",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/YAAAAA+NotoSansTCThin-Medium",
+      "embedded": true,
+      "type": "/Type0"
+    },
+    {
+      "name": "/ZAAAAA+Inter-Regular",
+      "embedded": true,
+      "type": "/Type0"
+    }
+  ],
+  "textEngine": "pdftotext",
+  "warnings": [],
+  "rasterImages": 0,
+  "cjkCharacters": 2003,
+  "expectedTextFound": [
+    "安全留白",
+    "最小使用尺寸",
+    "錯誤使用",
+    "#408EFB",
+    "AilePro"
+  ],
+  "problems": []
+}
