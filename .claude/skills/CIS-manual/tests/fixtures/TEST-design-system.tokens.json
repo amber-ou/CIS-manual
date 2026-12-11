@@ -1,0 +1,35 @@
+{
+  "$name": "TEST Design System（測試用）",
+  "color": {
+    "$type": "color",
+    "teal": { "500": { "$value": "#14B8A6" }, "700": { "$value": "#0F766E" }, "900": { "$value": "#134E4A" } },
+    "amber": { "500": { "$value": "#F59E0B" } },
+    "gray": { "0": { "$value": "#FFFFFF" }, "50": { "$value": "#F9FAFB" }, "900": { "$value": "#111827" } }
+  },
+  "semantic": {
+    "$type": "color",
+    "bg": {
+      "surface": { "$value": "{color.gray.0}" },
+      "canvas": { "$value": "{color.gray.50}" },
+      "primary": { "$value": "{color.teal.700}" },
+      "inverse": { "$value": "{color.gray.900}" }
+    },
+    "text": {
+      "primary": { "$value": "{color.gray.900}" },
+      "brand": { "$value": "{semantic.bg.primary}" },
+      "info": { "$value": "{color.teal.900}" }
+    },
+    "accent": { "$value": "{color.amber.500}" }
+  },
+  "font": {
+    "family": {
+      "zh": { "$type": "fontFamily", "$value": "Noto Sans TC" },
+      "en": { "$type": "fontFamily", "$value": "Inter" }
+    }
+  },
+  "typography": {
+    "heading": { "$type": "typography", "$value": { "fontSize": 28, "fontWeight": 600, "lineHeight": 36, "letterSpacing": 0 } },
+    "body": { "$type": "typography", "$value": { "fontSize": 15, "fontWeight": 400, "lineHeight": 24, "letterSpacing": 0 } },
+    "caption": { "$type": "typography", "$value": { "fontSize": 12, "fontWeight": 400, "lineHeight": 18, "letterSpacing": 0 } }
+  }
+}

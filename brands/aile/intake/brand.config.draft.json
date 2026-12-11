@@ -1,0 +1,54 @@
+{
+  "$schema": "references/config-schema.md",
+  "status": "draft",
+  "meta": {
+    "brandName": null,
+    "brandNameEn": null,
+    "manualTitle": null,
+    "manualTitleEn": "Brand Identity Guidelines",
+    "version": null,
+    "date": null
+  },
+  "concept": null,
+  "logos": [
+    {
+      "id": "primary",
+      "file": "assets/logos/Aile_logo_icon.svg",
+      "name": null,
+      "usage": null,
+      "approved": null
+    }
+  ],
+  "colors": {
+    "primary": null,
+    "secondary": [],
+    "logoColourNote": null,
+    "showSourceRamp": true
+  },
+  "print": null,
+  "versions": {
+    "fullColor": true,
+    "reverse": null,
+    "monoDark": null
+  },
+  "backgrounds": [],
+  "clearSpace": null,
+  "minSize": null,
+  "typography": null,
+  "supportGraphics": null,
+  "misuse": [
+    "stretch",
+    "recolor",
+    "rotate",
+    "clearspace",
+    "effects",
+    "contrast",
+    "rearrange"
+  ],
+  "sourceFiles": {
+    "designSystem": "/home/user/CIS-manual/brands/aile/input/AilePro Library(1).md",
+    "logos": [
+      "/home/user/CIS-manual/brands/aile/input/Aile_logo_icon.svg"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+<!-- 測試用 SVG（TEST ONLY）：非任何真實品牌。橫式組合，刻意含 20 單位檔案留白以驗證留白判斷。 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 160" width="560" height="160">
+  <g id="mark">
+    <circle cx="80" cy="80" r="60" fill="#0F766E"/>
+    <rect x="70" y="40" width="70" height="70" rx="8" fill="#F59E0B"/>
+  </g>
+  <g id="wordmark" fill="#0F766E">
+    <path d="M180 50h70v16h-27v64h-16V66h-27z"/>
+    <path d="M262 50h56v16h-40v16h34v16h-34v16h40v16h-56z"/>
+    <path d="M330 50h56v16h-40v16h40v48h-56v-16h40v-16h-40z"/>
+    <path d="M398 50h70v16h-27v64h-16V66h-27z"/>
+    <path d="M480 50h16v80h-16z"/>
+    <path d="M508 112h16v18h-16z"/>
+  </g>
+</svg>
